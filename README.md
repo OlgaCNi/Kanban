@@ -9,7 +9,6 @@ A Kanban board app built as a solution to the [Frontend Mentor](https://www.fron
 - [Built with](#built-with)
 - [Getting started](#getting-started)
 - [Project structure](#project-structure)
-- [Known limitations](#known-limitations)
 
 ## Overview
 
