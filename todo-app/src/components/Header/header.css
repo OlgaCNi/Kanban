@@ -1,0 +1,32 @@
+.header-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  background-color: var(--bg-surface);
+  justify-content: space-between;
+}
+.dotsButton {
+  font-size: 24px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: rgba(130, 143, 163, 1);
+  height: 48px;
+  margin-left: 24px;
+}
+.headerHeading {
+  margin-left: 24px;
+  margin-bottom: 0;
+}
+.header-items {
+  margin-right: 32px;
+}
+.headingXl {
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--text-primary);
+}
+
+#header-items-btns {
+  display: flex;
+}

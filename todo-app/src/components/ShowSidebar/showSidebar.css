@@ -1,0 +1,8 @@
+.hiddenSidebar-container {
+  background-color: var(--bg-surface);
+  height: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  padding-bottom: 20px;
+}

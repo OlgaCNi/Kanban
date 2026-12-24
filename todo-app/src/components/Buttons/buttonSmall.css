@@ -1,0 +1,20 @@
+.buttonSmall {
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+    height: 48px;
+    width: 174px;
+    border-radius: 24px;
+    border: none;
+}
+
+.buttonSmall:focus{
+    cursor: pointer;
+}
+
+.activeButton {
+    background-color: rgba(99, 95, 199, 1);
+}
+.unactiveButton {
+    background-color: rgba(99, 95, 199, 0.25);
+}

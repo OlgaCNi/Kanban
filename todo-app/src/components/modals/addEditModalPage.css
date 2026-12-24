@@ -1,0 +1,176 @@
+p {
+  margin-bottom: 0 !important;
+}
+
+.taskModalPage-container {
+  background-color: rgb(0, 0, 0, 0.5);
+}
+
+.taskModal-content {
+  max-width: 480px;
+  min-height: 523px;
+  padding: 32px;
+  box-sizing: border-box;
+}
+
+.columnModal-content {
+  max-width: 480px;
+  padding: 32px;
+  box-sizing: border-box;
+}
+
+.modal-header {
+  padding: 0 !important;
+  border-bottom: none !important;
+  justify-content: space-between;
+  min-height: 23px;
+}
+
+.modal-title {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.modal-body {
+  padding: 24px 0 0 0 !important;
+}
+
+.modalTitle {
+  font-size: 12px;
+  line-height: 15px;
+  font-weight: bold;
+  color: rgba(130, 143, 163, 1);
+}
+
+.modalInput {
+  font-size: 13px;
+  line-height: 23px;
+  font-weight: normal;
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  margin-top: 8px;
+  padding: 8px 16px;
+  resize: none;
+}
+
+.modalInput::placeholder {
+  color: var(--text-placeholder);
+}
+
+.modalInputTitle {
+  height: 40px;
+}
+
+.modalInputDescription {
+  min-height: 110px;
+  box-sizing: border-box;
+}
+
+.modalInputSubtask {
+  height: 40px;
+  width: 385px;
+}
+
+.deleteSubtaskBtn {
+  background-color: var(--bg-surface);
+  border: none;
+  padding: 0;
+}
+
+.subtaskArea {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.modalSubtaskInput-container {
+  margin-bottom: 12px;
+}
+
+.modalStatusInput-container {
+  margin-top: 24px;
+  margin-bottom: 24px;
+}
+
+#statusInput {
+  width: 100%;
+}
+
+.dotsTaskButton {
+  font-size: 24px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: rgba(130, 143, 163, 1);
+  height: 23px;
+}
+
+.taskModal-text {
+  font-size: 13px;
+  line-height: 23px;
+  color: rgba(130, 143, 163, 1);
+  text-align: justify;
+  margin-bottom: 24px !important;
+}
+
+.taskModal-subtasksList {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.subtasksListItems {
+  color: var(--text-primary);
+  background-color: var(--bg-main);
+  min-height: 40px;
+  margin-bottom: 8px;
+  line-height: 40px;
+  padding-left: 12px;
+  border-radius: 4px;
+}
+.subtasksIsCompleted {
+  color: var(--text-completed);
+  text-decoration: line-through;
+}
+.subtasksListItems:hover {
+  background-color: rgba(168, 164, 255, 1);
+  cursor: pointer;
+}
+.checkboxInput {
+  margin-right: 16px;
+  height: 16px;
+  width: 16px;
+  cursor: pointer;
+  appearance: none;
+  border-radius: 2px;
+  border: 1px solid var(--border);
+  background-color: var(--bg-surface);
+  vertical-align: middle;
+  position: relative;
+}
+
+.checkboxInput:checked {
+  background-color: rgba(99, 95, 199, 1);
+}
+.checkboxInput:checked::after {
+  color: white;
+  content: "✓";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 12px;
+}
+
+.editBoardModal-btn-1 {
+  margin-top: 10px;
+}
+
+.editBoardModal-btn-2 {
+  margin-top: 20px;
+}
+
+#modalTitle-container {
+  margin-bottom: 24px;
+}

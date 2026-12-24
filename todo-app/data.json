@@ -1,0 +1,518 @@
+{
+  "boards": [
+    {
+      "id": 0,
+      "name": "Platform Launch",
+      "columns": [
+        {
+          "name": "Todo",
+          "id": 0,
+          "tasks": [
+            {
+              "title": "Build UI for onboarding flow",
+              "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque ac vulputate lacus. Vestibulum sit amet aliquet risus. Integer fermentum mattis rhoncus. Praesent tellus nunc, aliquam id est vel, maximus fringilla turpis. Phasellus tempor odio at euismod faucibus. Ut non varius augue. Phasellus lectus diam, molestie a aliquam at, tristique eget tortor. In ultrices nibh eget sodales varius. Interdum et malesuada fames ac ante ipsum primis in faucibus.",
+              "status": "Todo",
+              "date": "2025-03-12",
+              "subtasks": [
+                {
+                  "title": "Sign up page",
+                  "isCompleted": true,
+                  "id": 0
+                },
+                {
+                  "title": "Sign in page",
+                  "isCompleted": false,
+                  "id": 1
+                },
+                {
+                  "title": "Welcome page",
+                  "isCompleted": false,
+                  "id": 2
+                }
+              ]
+            },
+            {
+              "title": "Build UI for search",
+              "description": "Aenean sodales erat vitae elementum hendrerit. Aliquam posuere nulla non sapien iaculis congue. Suspendisse malesuada mauris eu urna fringilla, vel lacinia arcu elementum. Duis sit amet sapien molestie, congue justo ut, congue ipsum. Nullam tincidunt pellentesque est, vitae mattis nibh ornare at. Nullam consectetur tellus et justo cursus porta. Duis eleifend libero a euismod scelerisque. Fusce vel nisi in risus interdum eleifend. Proin sagittis orci cursus ante sollicitudin posuere.",
+              "status": "Todo",
+              "date": "2024-03-12",
+              "subtasks": [
+                {
+                  "title": "Search page",
+                  "isCompleted": false,
+                  "id": 0
+                }
+              ]
+            },
+            {
+              "title": "Build settings UI",
+              "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque vehicula placerat justo a ultrices. Donec iaculis dui quis turpis interdum, vitae scelerisque risus eleifend. Phasellus vitae consectetur metus. Etiam sit amet pharetra mauris, ut semper orci. Fusce rhoncus est vel auctor vestibulum. Maecenas nibh diam, scelerisque eu maximus nec, finibus a urna. Aenean aliquet a massa ut facilisis. Cras tortor dui, ullamcorper quis pulvinar nec, egestas sed ligula. Nulla eu tellus blandit, sagittis neque vitae, commodo nulla. Vivamus facilisis lectus diam, sit amet finibus magna placerat vel. Phasellus ligula erat, finibus quis enim et, posuere pretium velit.",
+              "status": "Todo",
+              "date": "2023-03-12",
+              "subtasks": [
+                {
+                  "title": "Account page",
+                  "isCompleted": false,
+                  "id": 0
+                },
+                {
+                  "title": "Billing page",
+                  "isCompleted": false,
+                  "id": 1
+                }
+              ]
+            },
+            {
+              "title": "QA and test all major user journeys",
+              "description": "Once we feel version one is ready, we need to rigorously test it both internally and externally to identify any major gaps.",
+              "status": "Todo",
+              "date": "2022-03-12",
+              "subtasks": [
+                {
+                  "title": "Internal testing",
+                  "isCompleted": false,
+                  "id": 0
+                },
+                {
+                  "title": "External testing",
+                  "isCompleted": false,
+                  "id": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Doing",
+          "id": 1,
+          "tasks": [
+            {
+              "title": "Design settings and search pages",
+              "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam porta, eros at tincidunt placerat, purus neque ornare orci, id sagittis velit erat non purus. Vestibulum interdum tempus erat ac sodales. Praesent cursus consectetur mi a dignissim. Nulla turpis urna, venenatis a vulputate id, tincidunt vel ligula. Praesent a tempor nibh, id maximus est. Vivamus eu porttitor justo. Suspendisse suscipit mattis tellus, in mollis nibh finibus non. Etiam volutpat venenatis dui, vitae consequat odio finibus eget. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ultricies dui a condimentum vulputate. Ut semper, justo eget porttitor rutrum, dui est feugiat enim, ac gravida magna libero sit amet est. Cras vel tincidunt nisl, vel ultrices enim. Vestibulum iaculis tempor nisi, a condimentum augue tempor quis.",
+              "status": "Doing",
+              "date": "2021-03-12",
+              "subtasks": [
+                {
+                  "title": "Settings - Account page",
+                  "isCompleted": true,
+                  "id": 0
+                },
+                {
+                  "title": "Settings - Billing page",
+                  "isCompleted": true,
+                  "id": 1
+                },
+                {
+                  "title": "Search page",
+                  "isCompleted": false,
+                  "id": 2
+                }
+              ]
+            },
+            {
+              "title": "Add account management endpoints",
+              "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed varius, leo vel condimentum porttitor, magna sapien ultricies ex, eget gravida nisl mauris a augue. Suspendisse augue nulla, cursus nec lobortis nec, tempor vel dolor. Donec a sem eu odio lacinia tincidunt. Nulla turpis tortor, sollicitudin nec felis eu, congue condimentum ligula. Aenean commodo dignissim molestie. Etiam pharetra nunc in bibendum varius. Morbi pulvinar cursus commodo. Nam at tincidunt arcu, sollicitudin iaculis arcu. Nunc ac sollicitudin lorem. Pellentesque lacinia arcu velit.",
+              "status": "Doing",
+              "date": "2020-03-12",
+              "subtasks": [
+                {
+                  "title": "Upgrade plan",
+                  "isCompleted": true,
+                  "id": 0
+                },
+                {
+                  "title": "Cancel plan",
+                  "isCompleted": true,
+                  "id": 1
+                },
+                {
+                  "title": "Update payment method",
+                  "isCompleted": false,
+                  "id": 2
+                }
+              ]
+            },
+            {
+              "title": "Design onboarding flow",
+              "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam aliquam risus nisl. Phasellus placerat augue in velit gravida volutpat. Ut finibus vehicula lorem, eu malesuada mi interdum sed. Interdum et malesuada fames ac ante ipsum primis in faucibus. Donec non placerat erat. Fusce purus risus, efficitur ut leo ac, tristique pretium dolor. Phasellus bibendum.",
+              "status": "Doing",
+              "date": "2019-03-12",
+              "subtasks": [
+                {
+                  "title": "Sign up page",
+                  "isCompleted": true,
+                  "id": 0
+                },
+                {
+                  "title": "Sign in page",
+                  "isCompleted": false,
+                  "id": 1
+                },
+                {
+                  "title": "Welcome page",
+                  "isCompleted": false,
+                  "id": 2
+                }
+              ]
+            },
+            {
+              "title": "Add search enpoints",
+              "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam aliquam risus nisl. Phasellus placerat augue in velit gravida volutpat. Ut finibus vehicula lorem, eu malesuada mi interdum sed. Interdum et malesuada fames ac ante ipsum primis in faucibus. Donec non placerat erat. Fusce purus risus, efficitur ut leo ac, tristique pretium dolor. Phasellus bibendum.",
+              "status": "Doing",
+              "date": "2018-03-12",
+              "subtasks": [
+                {
+                  "title": "Add search endpoint",
+                  "isCompleted": true,
+                  "id": 0
+                },
+                {
+                  "title": "Define search filters",
+                  "isCompleted": false,
+                  "id": 1
+                }
+              ]
+            },
+            {
+              "title": "Add authentication endpoints",
+              "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam aliquam risus nisl. Phasellus placerat augue in velit gravida volutpat. Ut finibus vehicula lorem, eu malesuada mi interdum sed. Interdum et malesuada fames ac ante ipsum primis in faucibus. Donec non placerat erat. Fusce purus risus, efficitur ut leo ac, tristique pretium dolor. Phasellus bibendum.",
+              "status": "Doing",
+              "date": "2017-03-12",
+              "subtasks": [
+                {
+                  "title": "Define user model",
+                  "isCompleted": true,
+                  "id": 0
+                },
+                {
+                  "title": "Add auth endpoints",
+                  "isCompleted": false,
+                  "id": 1
+                }
+              ]
+            },
+            {
+              "title": "Research pricing points of various competitors and trial different business models",
+              "description": "We know what we're planning to build for version one. Now we need to finalise the first pricing model we'll use. Keep iterating the subtasks until we have a coherent proposition.",
+              "status": "Doing",
+              "date": "2016-03-12",
+              "subtasks": [
+                {
+                  "title": "Research competitor pricing and business models",
+                  "isCompleted": true,
+                  "id": 0
+                },
+                {
+                  "title": "Outline a business model that works for our solution",
+                  "isCompleted": false,
+                  "id": 1
+                },
+                {
+                  "title": "Talk to potential customers about our proposed solution and ask for fair price expectancy",
+                  "isCompleted": false,
+                  "id": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Done",
+          "id": 2,
+          "tasks": [
+            {
+              "title": "Conduct 5 wireframe tests",
+              "description": "Ensure the layout continues to make sense and we have strong buy-in from potential users.",
+              "status": "Done",
+              "date": "2015-03-12",
+              "subtasks": [
+                {
+                  "title": "Complete 5 wireframe prototype tests",
+                  "isCompleted": true,
+                  "id": 0
+                }
+              ]
+            },
+            {
+              "title": "Create wireframe prototype",
+              "description": "Create a greyscale clickable wireframe prototype to test our asssumptions so far.",
+              "status": "Done",
+              "date": "2014-03-12",
+              "subtasks": [
+                {
+                  "title": "Create clickable wireframe prototype in Balsamiq",
+                  "isCompleted": true,
+                  "id": 0
+                }
+              ]
+            },
+            {
+              "title": "Review results of usability tests and iterate",
+              "description": "Keep iterating through the subtasks until we're clear on the core concepts for the app.",
+              "status": "Done",
+              "date": "2013-03-12",
+              "subtasks": [
+                {
+                  "title": "Meet to review notes from previous tests and plan changes",
+                  "isCompleted": true,
+                  "id": 0
+                },
+                {
+                  "title": "Make changes to paper prototypes",
+                  "isCompleted": true,
+                  "id": 1
+                },
+                {
+                  "title": "Conduct 5 usability tests",
+                  "isCompleted": true,
+                  "id": 2
+                }
+              ]
+            },
+            {
+              "title": "Create paper prototypes and conduct 10 usability tests with potential customers",
+              "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam aliquam risus nisl. Phasellus placerat augue in velit gravida volutpat. Ut finibus vehicula lorem, eu malesuada mi interdum sed. Interdum et malesuada fames ac ante ipsum primis in faucibus. Donec non placerat erat. Fusce purus risus, efficitur ut leo ac, tristique pretium dolor. Phasellus bibendum.",
+              "status": "Done",
+              "date": "2012-03-12",
+              "subtasks": [
+                {
+                  "title": "Create paper prototypes for version one",
+                  "isCompleted": true,
+                  "id": 0
+                },
+                {
+                  "title": "Complete 10 usability tests",
+                  "isCompleted": true,
+                  "id": 1
+                }
+              ]
+            },
+            {
+              "title": "Market discovery",
+              "description": "We need to define and refine our core product. Interviews will help us learn common pain points and help us define the strongest MVP.",
+              "status": "Done",
+              "date": "2011-03-12",
+              "subtasks": [
+                {
+                  "title": "Interview 10 prospective customers",
+                  "isCompleted": true,
+                  "id": 0
+                }
+              ]
+            },
+            {
+              "title": "Competitor analysis",
+              "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam aliquam risus nisl. Phasellus placerat augue in velit gravida volutpat. Ut finibus vehicula lorem, eu malesuada mi interdum sed. Interdum et malesuada fames ac ante ipsum primis in faucibus. Donec non placerat erat. Fusce purus risus, efficitur ut leo ac, tristique pretium dolor. Phasellus bibendum.",
+              "status": "Done",
+              "date": "2010-03-12",
+              "subtasks": [
+                {
+                  "title": "Find direct and indirect competitors",
+                  "isCompleted": true,
+                  "id": 0
+                },
+                {
+                  "title": "SWOT analysis for each competitor",
+                  "isCompleted": true,
+                  "id": 1
+                }
+              ]
+            },
+            {
+              "title": "Research the market",
+              "description": "We need to get a solid overview of the market to ensure we have up-to-date estimates of market size and demand.",
+              "status": "Done",
+              "date": "2009-03-12",
+              "subtasks": [
+                {
+                  "title": "Write up research analysis",
+                  "isCompleted": true,
+                  "id": 0
+                },
+                {
+                  "title": "Calculate TAM",
+                  "isCompleted": true,
+                  "id": 1
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "name": "Marketing Plan",
+      "columns": [
+        {
+          "name": "Todo",
+          "id": 0,
+          "tasks": [
+            {
+              "title": "Plan Product Hunt launch",
+              "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam aliquam risus nisl. Phasellus placerat augue in velit gravida volutpat. Ut finibus vehicula lorem, eu malesuada mi interdum sed. Interdum et malesuada fames ac ante ipsum primis in faucibus. Donec non placerat erat. Fusce purus risus, efficitur ut leo ac, tristique pretium dolor. Phasellus bibendum.",
+              "status": "Todo",
+              "date": "2008-03-12",
+              "subtasks": [
+                {
+                  "title": "Find hunter",
+                  "isCompleted": false,
+                  "id": 0
+                },
+                {
+                  "title": "Gather assets",
+                  "isCompleted": false,
+                  "id": 1
+                },
+                {
+                  "title": "Draft product page",
+                  "isCompleted": false,
+                  "id": 2
+                },
+                {
+                  "title": "Notify customers",
+                  "isCompleted": false,
+                  "id": 3
+                },
+                {
+                  "title": "Notify network",
+                  "isCompleted": false,
+                  "id": 4
+                },
+                {
+                  "title": "Launch!",
+                  "isCompleted": false,
+                  "id": 5
+                }
+              ]
+            },
+            {
+              "title": "Share on Show HN",
+              "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam aliquam risus nisl. Phasellus placerat augue in velit gravida volutpat. Ut finibus vehicula lorem, eu malesuada mi interdum sed. Interdum et malesuada fames ac ante ipsum primis in faucibus. Donec non placerat erat. Fusce purus risus, efficitur ut leo ac, tristique pretium dolor. Phasellus bibendum.",
+              "status": "Todo",
+              "date": "2007-03-12",
+              "subtasks": [
+                {
+                  "title": "Draft out HN post",
+                  "isCompleted": false,
+                  "id": 0
+                },
+                {
+                  "title": "Get feedback and refine",
+                  "isCompleted": false,
+                  "id": 1
+                },
+                {
+                  "title": "Publish post",
+                  "isCompleted": false,
+                  "id": 2
+                }
+              ]
+            },
+            {
+              "title": "Write launch article to publish on multiple channels",
+              "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam aliquam risus nisl. Phasellus placerat augue in velit gravida volutpat. Ut finibus vehicula lorem, eu malesuada mi interdum sed. Interdum et malesuada fames ac ante ipsum primis in faucibus. Donec non placerat erat. Fusce purus risus, efficitur ut leo ac, tristique pretium dolor. Phasellus bibendum.",
+              "status": "Todo",
+              "date": "2006-03-12",
+              "subtasks": [
+                {
+                  "title": "Write article",
+                  "isCompleted": false,
+                  "id": 0
+                },
+                {
+                  "title": "Publish on LinkedIn",
+                  "isCompleted": false,
+                  "id": 1
+                },
+                {
+                  "title": "Publish on Inndie Hackers",
+                  "isCompleted": false,
+                  "id": 2
+                },
+                {
+                  "title": "Publish on Medium",
+                  "isCompleted": false,
+                  "id": 3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Doing",
+          "id": 1,
+          "tasks": []
+        },
+        {
+          "name": "Done",
+          "id": 2,
+          "tasks": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Roadmap",
+      "columns": [
+        {
+          "name": "Now",
+          "id": 0,
+          "tasks": [
+            {
+              "title": "Launch version one",
+              "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam aliquam risus nisl. Phasellus placerat augue in velit gravida volutpat. Ut finibus vehicula lorem, eu malesuada mi interdum sed. Interdum et malesuada fames ac ante ipsum primis in faucibus. Donec non placerat erat. Fusce purus risus, efficitur ut leo ac, tristique pretium dolor. Phasellus bibendum.",
+              "status": "Now",
+              "date": "2005-03-12",
+              "subtasks": [
+                {
+                  "title": "Launch privately to our waitlist",
+                  "isCompleted": false,
+                  "id": 0
+                },
+                {
+                  "title": "Launch publicly on PH, HN, etc.",
+                  "isCompleted": false,
+                  "id": 1
+                }
+              ]
+            },
+            {
+              "title": "Review early feedback and plan next steps for roadmap",
+              "description": "Beyond the initial launch, we're keeping the initial roadmap completely empty. This meeting will help us plan out our next steps based on actual customer feedback.",
+              "status": "Now",
+              "date": "2004-03-12",
+              "subtasks": [
+                {
+                  "title": "Interview 10 customers",
+                  "isCompleted": false,
+                  "id": 0
+                },
+                {
+                  "title": "Review common customer pain points and suggestions",
+                  "isCompleted": false,
+                  "id": 1
+                },
+                {
+                  "title": "Outline next steps for our roadmap",
+                  "isCompleted": false,
+                  "id": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Next",
+          "id": 1,
+          "tasks": []
+        },
+        {
+          "name": "Later",
+          "id": 2,
+          "tasks": []
+        }
+      ]
+    }
+  ]
+}

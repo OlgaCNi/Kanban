@@ -1,0 +1,20 @@
+* {
+    margin: 0;
+}
+
+.empty-space {
+    color: rgba(130, 143, 163, 1);
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 32px;
+}
+
+.empty-space-container {
+    display: flex;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: var(--bg-main);
+}
+

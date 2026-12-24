@@ -1,0 +1,33 @@
+.h1 {
+  margin: 0;
+}
+
+.app-body {
+  height: 100vh;
+}
+
+.app-container {
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+  height: 100vh;
+  gap: 1px;
+}
+
+.app-container-noSidebar {
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr);
+  height: 100vh;
+  gap: 1px;
+}
+
+.app-items {
+  display: grid;
+  grid-template-rows: 97px minmax(0, 1fr);
+  min-width: 0;
+  min-height: 0;
+  gap: 0.5px;
+}
+
+.hedingXl {
+  font-size: 24px;
+}

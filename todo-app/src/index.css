@@ -1,0 +1,32 @@
+:root {
+  --bg-body: rgba(228, 235, 250, 1);
+  --bg-main: rgba(244, 247, 253, 1);
+  --bg-surface: rgba(255, 255, 255, 1);
+  --bg-surface-transparent: rgba(255, 255, 255, 0.5);
+  --text-primary: rgba(0, 1, 18, 1);
+  --text-secondary: rgba(130, 143, 163, 1);
+  --text-placeholder: rgba(0, 1, 18, 0.25);
+  --text-completed: rgba(0, 1, 18, 0.5);
+  --border: rgba(228, 235, 250, 1);
+  --border-input: rgba(130, 143, 163, 0.25);
+  --primary: rgba(99, 95, 199, 1);
+  --primary-hover: rgba(168, 164, 255, 1);
+  --danger: rgba(234, 85, 85, 1);
+}
+
+[data-theme="dark"] {
+  --bg-body: rgba(32, 33, 44, 1);
+  --bg-main: rgba(32, 33, 44, 1);
+  --bg-surface: rgba(43, 44, 55, 1);
+  --bg-surface-transparent: rgba(43, 44, 55, 0.5);
+  --text-primary: rgba(255, 255, 255, 1);
+  --border: rgba(62, 63, 78, 1);
+  --text-placeholder: rgba(255, 255, 255, 0.25);
+  --text-completed: rgba(255, 255, 255, 0.5);
+}
+
+body {
+  background-color: var(--bg-body);
+  color: var(--text-primary);
+  font-family: "Plus Jakarta Sans", sans-serif;
+}

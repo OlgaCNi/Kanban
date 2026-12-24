@@ -1,0 +1,17 @@
+.deleteModal-content {
+    width: 480px;
+    min-height: 229px;
+    padding: 32px;
+    box-sizing: border-box;
+}
+
+.deleteModal-title {
+    color: rgba(234, 85, 85, 1);
+}
+
+.deleteModal-text {
+    font-size: 13px;
+    line-height: 23px;
+    margin-bottom: 24px !important;
+    color: rgba(130, 143, 163, 1);
+}

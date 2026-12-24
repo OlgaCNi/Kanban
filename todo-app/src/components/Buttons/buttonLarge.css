@@ -1,0 +1,26 @@
+.buttonLarge {
+    color: white;
+    font-weight: bold;
+    font-size: 13px;
+    height: 40px;
+    width: 416px;
+    border-radius: 20px;
+    border: none;
+    line-height: 23px;
+}
+
+.buttonLarge:focus{
+    cursor: pointer;
+}
+
+.activeButton {
+    background-color: rgba(99, 95, 199, 1);
+}
+.unactiveButton {
+    background-color: rgba(99, 95, 199, 0.25);
+}
+
+.subButton {
+    background-color: rgba(99, 95, 199, 0.1);
+    color: rgba(99, 95, 199, 1);
+}

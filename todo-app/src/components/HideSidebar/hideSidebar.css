@@ -1,0 +1,21 @@
+.hideSidebar {
+  color: rgba(130, 143, 163, 1);
+  font-size: 15px;
+  font-weight: bold;
+  margin-left: 15px;
+}
+.hideSidebar-container {
+  display: flex;
+  flex-direction: row;
+  width: 276px;
+  height: 48px;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  background: none;
+  font: inherit;
+}
+
+.hideSidebar-container:hover {
+  cursor: pointer;
+}

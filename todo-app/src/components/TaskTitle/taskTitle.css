@@ -1,0 +1,29 @@
+.taskTitle {
+  font-size: 15px;
+  font-weight: bold;
+  line-height: 19px;
+}
+
+.subtasksTitle {
+  font-size: 12px;
+  font-weight: bold;
+  line-height: 15px;
+  color: rgba(130, 143, 163, 1);
+  margin-top: 8px;
+  margin-bottom: 0;
+}
+
+.dateTitle {
+  font-size: 10px;
+  font-weight: normal;
+  line-height: 10px;
+  color: rgba(130, 143, 163, 1);
+  margin-top: 8px;
+  margin-bottom: 0;
+}
+
+/* #taskTitlebtn {
+  border: none;
+  background-color: transparent;
+}
+ */

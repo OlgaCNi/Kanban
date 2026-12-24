@@ -1,0 +1,16 @@
+.boardTask-container {
+  width: 280px;
+  min-height: 88px;
+  background-color: var(--bg-surface);
+  margin-top: 20px;
+  border: none;
+  border-radius: 8px;
+  padding: 23px 16px;
+  box-sizing: border-box;
+  color: var(--text-primary);
+  position: relative;
+}
+
+.boardTask-container:hover {
+  cursor: pointer;
+}

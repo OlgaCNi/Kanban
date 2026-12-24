@@ -1,0 +1,42 @@
+.sidebar-container {
+    background-color: var(--bg-surface);
+    height: 100%;
+    display: grid;
+    grid-template-rows: [row1-start] 98px [row1-end] auto [third-line] 112px [last-line];
+}
+
+.logo-item {
+    margin: 33px 0 0 34px;
+}
+
+.sidebar-items {
+    margin-top: 16px;
+    width: 276px;
+    flex: 1;
+    justify-self: start;
+}
+
+.sidebar-heading {
+    margin: 0 0 32px 32px;
+    font-size: 12px;
+    color: rgba(130, 143, 163, 1);
+    font-weight: bold;
+    letter-spacing: 2.4px;
+}
+
+.createNewBoardButton {
+    color: rgba(99, 95, 199, 1);
+    font-size: 15px;
+    font-weight: bold;
+    width: 276px;
+    height: 48px;
+    background-color: var(--bg-surface);
+    border: none;
+    text-align: start;
+    padding-left: 32px;
+}
+
+.iconBoardCreateNewBoard {
+    filter: brightness(0) saturate(100%) invert(39%) sepia(61%) saturate(749%) hue-rotate(208deg) brightness(95%) contrast(90%);
+    margin-right: 16px;
+}

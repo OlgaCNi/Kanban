@@ -1,0 +1,19 @@
+.board-container {
+  width: 280px;
+  flex-shrink: 0;
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  margin-right: 24px;
+  box-sizing: border-box;
+}
+
+.boardTask-list {
+  min-height: 100px;
+}
+
+.boardTask-list-over {
+  background-color: var(--bg-surface);
+  border-radius: 8px;
+  margin-top: 20px;
+}

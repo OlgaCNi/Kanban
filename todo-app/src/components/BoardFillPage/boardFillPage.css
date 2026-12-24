@@ -1,0 +1,26 @@
+.boardFillPage-container {
+  background-color: var(--bg-main);
+  height: 100%;
+  overflow: auto;
+}
+
+.boardFillPage-items {
+  display: flex;
+  margin: 24px 0 50px 24px;
+  flex-direction: row;
+}
+
+.boardFillPage-newColumn-tile {
+  width: 280px;
+  flex-shrink: 0;
+  height: 100vh;
+  background-color: var(--bg-surface-transparent);
+  margin: 46px 24px 0 0;
+  color: var(--text-secondary);
+  font-weight: bold;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+}

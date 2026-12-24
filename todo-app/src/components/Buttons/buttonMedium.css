@@ -1,0 +1,23 @@
+.buttonMedium {
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+    height: 40px;
+    width: 200px;
+    border-radius: 24px;
+    border: none;
+    background-color: rgba(99, 95, 199, 0.1);
+}
+
+.buttonMedium:focus{
+    cursor: pointer;
+}
+
+.deleteButton {
+    background-color: rgba(234, 85, 85, 1);
+    margin-right: 16px;
+}
+
+.cancelButton {
+    color: rgba(99, 95, 199, 1);
+}
